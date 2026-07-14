@@ -1,0 +1,270 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Attendance Dashboard</title>
+
+<script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+
+<style>
+
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family:Arial,sans-serif;
+}
+
+body{
+    background:#f4f6f9;
+}
+
+header{
+    background:#003366;
+    color:white;
+    text-align:center;
+    padding:20px;
+}
+
+.container{
+    width:95%;
+    margin:30px auto;
+}
+
+.cards{
+    display:flex;
+    justify-content:space-between;
+    gap:20px;
+    margin-bottom:30px;
+}
+
+.card{
+    flex:1;
+    background:white;
+    padding:20px;
+    border-radius:10px;
+    text-align:center;
+    box-shadow:0 5px 15px rgba(0,0,0,.15);
+}
+
+.card h2{
+    color:#003366;
+    margin-bottom:10px;
+}
+
+.card p{
+    font-size:28px;
+    font-weight:bold;
+    color:#2563eb;
+}
+
+.chart-box{
+    background:white;
+    padding:25px;
+    border-radius:10px;
+    margin-bottom:30px;
+    box-shadow:0 5px 15px rgba(0,0,0,.15);
+}
+
+canvas{
+    max-width:900px;
+    margin:auto;
+    display:block;
+}
+
+table{
+    width:100%;
+    border-collapse:collapse;
+    background:white;
+    box-shadow:0 5px 15px rgba(0,0,0,.15);
+}
+
+th{
+    background:#003366;
+    color:white;
+    padding:12px;
+}
+
+td{
+    text-align:center;
+    padding:12px;
+    border-bottom:1px solid #ddd;
+}
+
+tr:nth-child(even){
+    background:#f8f8f8;
+}
+
+</style>
+
+</head>
+
+<body>
+
+<header>
+
+<h1>Student Attendance Dashboard</h1>
+
+<p>Akshaya College of Engineering and Technology</p>
+
+</header>
+
+<div class="container">
+
+<div class="cards">
+
+<div class="card">
+<h2>Overall Attendance</h2>
+<p>92%</p>
+</div>
+
+<div class="card">
+<h2>Total Present</h2>
+<p>180 Days</p>
+</div>
+
+<div class="card">
+<h2>Total Absent</h2>
+<p>16 Days</p>
+</div>
+
+</div>
+
+<div class="chart-box">
+
+<h2 style="text-align:center;margin-bottom:20px;">
+Overall Attendance (Pie Chart)
+</h2>
+
+<canvas id="pieChart"></canvas>
+
+</div>
+
+<div class="chart-box">
+
+<h2 style="text-align:center;margin-bottom:20px;">
+Monthly Attendance (Bar Chart)
+</h2>
+
+<canvas id="barChart"></canvas>
+
+</div>
+
+<table>
+
+<tr>
+<th>Month</th>
+<th>Present</th>
+<th>Absent</th>
+</tr>
+
+<tr><td>Nov 2025</td><td>22</td><td>2</td></tr>
+<tr><td>Dec 2025</td><td>20</td><td>3</td></tr>
+<tr><td>Jan 2026</td><td>24</td><td>1</td></tr>
+<tr><td>Feb 2026</td><td>21</td><td>2</td></tr>
+<tr><td>Mar 2026</td><td>23</td><td>1</td></tr>
+<tr><td>Apr 2026</td><td>22</td><td>2</td></tr>
+<tr><td>May 2026</td><td>24</td><td>1</td></tr>
+<tr><td>Jun 2026</td><td>24</td><td>4</td></tr>
+
+</table>
+
+</div>
+
+<script>
+
+// Pie Chart
+
+new Chart(document.getElementById("pieChart"),{
+
+type:"pie",
+
+data:{
+
+labels:["Present","Absent"],
+
+datasets:[{
+
+data:[180,16],
+
+backgroundColor:[
+"#28a745",
+"#dc3545"
+]
+
+}]
+
+}
+
+});
+
+
+// Bar Chart
+
+new Chart(document.getElementById("barChart"),{
+
+type:"bar",
+
+data:{
+
+labels:[
+"Nov-25",
+"Dec-25",
+"Jan-26",
+"Feb-26",
+"Mar-26",
+"Apr-26",
+"May-26",
+"Jun-26"
+],
+
+datasets:[
+{
+
+label:"Present",
+
+data:[22,20,24,21,23,22,24,24],
+
+backgroundColor:"#2563eb"
+
+},
+
+{
+
+label:"Absent",
+
+data:[2,3,1,2,1,2,1,4],
+
+backgroundColor:"#dc3545"
+
+}
+
+]
+
+},
+
+options:{
+
+responsive:true,
+
+plugins:{
+legend:{
+position:"top"
+}
+},
+
+scales:{
+y:{
+beginAtZero:true
+}
+}
+
+}
+
+});
+
+</script>
+
+</body>
+</html>

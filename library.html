@@ -1,0 +1,274 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>Library Management</title>
+
+<style>
+
+*{
+margin:0;
+padding:0;
+box-sizing:border-box;
+font-family:Arial,sans-serif;
+}
+
+body{
+background:#f4f6f9;
+}
+
+header{
+background:#003366;
+color:white;
+text-align:center;
+padding:20px;
+}
+
+.container{
+width:95%;
+margin:30px auto;
+}
+
+.profile{
+background:white;
+padding:20px;
+border-radius:10px;
+box-shadow:0 5px 15px rgba(0,0,0,.15);
+margin-bottom:20px;
+}
+
+.profile h2{
+color:#003366;
+margin-bottom:10px;
+}
+
+.cards{
+display:flex;
+gap:20px;
+margin-bottom:25px;
+}
+
+.card{
+flex:1;
+background:white;
+padding:20px;
+text-align:center;
+border-radius:10px;
+box-shadow:0 5px 15px rgba(0,0,0,.15);
+}
+
+.card h3{
+color:#003366;
+margin-bottom:10px;
+}
+
+.card p{
+font-size:28px;
+font-weight:bold;
+color:#2563eb;
+}
+
+table{
+width:100%;
+border-collapse:collapse;
+background:white;
+box-shadow:0 5px 15px rgba(0,0,0,.15);
+}
+
+th{
+background:#003366;
+color:white;
+padding:15px;
+}
+
+td{
+padding:14px;
+text-align:center;
+border-bottom:1px solid #ddd;
+}
+
+tr:nth-child(even){
+background:#f9f9f9;
+}
+
+.available{
+color:green;
+font-weight:bold;
+}
+
+footer{
+margin-top:30px;
+background:#003366;
+color:white;
+text-align:center;
+padding:15px;
+}
+
+button{
+margin-top:25px;
+padding:12px 25px;
+background:#2563eb;
+color:white;
+border:none;
+border-radius:5px;
+cursor:pointer;
+font-size:16px;
+}
+
+button:hover{
+background:#003366;
+}
+
+</style>
+
+</head>
+
+<body>
+
+<header>
+
+<h1>Akshaya College of Engineering and Technology</h1>
+
+<h2>Library Management System</h2>
+
+</header>
+
+<div class="container">
+
+<div class="profile">
+
+<h2>Student Information</h2>
+
+<p><b>Name :</b> Vignash Kumar V</p>
+
+<p><b>Register No :</b> 23CS092</p>
+
+<p><b>Department :</b> Computer Science and Engineering</p>
+
+<p><b>Library ID :</b> ACETLIB20260092</p>
+
+</div>
+
+<div class="cards">
+
+<div class="card">
+<h3>Total Books Issued</h3>
+<p>3</p>
+</div>
+
+<div class="card">
+<h3>Books Returned</h3>
+<p>15</p>
+</div>
+
+<div class="card">
+<h3>Fine Amount</h3>
+<p>₹0</p>
+</div>
+
+</div>
+
+<table>
+
+<tr>
+
+<th>Book ID</th>
+
+<th>Book Name</th>
+
+<th>Author</th>
+
+<th>Issue Date</th>
+
+<th>Due Date</th>
+
+<th>Status</th>
+
+</tr>
+
+<tr>
+
+<td>BK101</td>
+
+<td>Cloud Computing</td>
+
+<td>Rajkumar Buyya</td>
+
+<td>10-Jun-2026</td>
+
+<td>10-Jul-2026</td>
+
+<td class="available">Issued</td>
+
+</tr>
+
+<tr>
+
+<td>BK205</td>
+
+<td>Cryptography and Network Security</td>
+
+<td>William Stallings</td>
+
+<td>15-Jun-2026</td>
+
+<td>15-Jul-2026</td>
+
+<td class="available">Issued</td>
+
+</tr>
+
+<tr>
+
+<td>BK312</td>
+
+<td>Compiler Design</td>
+
+<td>Alfred V. Aho</td>
+
+<td>20-Jun-2026</td>
+
+<td>20-Jul-2026</td>
+
+<td class="available">Issued</td>
+
+</tr>
+
+</table>
+
+
+</div>
+
+<footer>
+
+© 2026 Akshaya College of Engineering and Technology
+
+</footer>
+
+<script>
+
+function libraryAlert(){
+
+alert(
+
+"Library Rules\n\n"
+
++"• Maximum Books Allowed : 3\n"
+
++"• Return books before the due date.\n"
+
++"• Fine: ₹2 per day after due date.\n"
+
++"• Keep your Library ID card while borrowing books."
+
+);
+
+}
+
+</script>
+
+</body>
+</html>
